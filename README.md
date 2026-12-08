@@ -28,12 +28,25 @@ and maintainability.
 
 ## Featured Projects
 
-- [WordPress Custom Development](#)
-- [WooCommerce Integration Demo](#)
-- [Reusable Frontend Components](#)
-- [WordPress Performance Tools](#)
+- https://www.girltoxaesthetics.com/
+- https://stay-sculpted.com/
+- https://myannapolisdentist.com/
+- https://balancedhealthfunctionalmedicine.com/
+- https://khrommedspa.com/
+- https://ritualbyth.com/
+- https://sandpointmedspa.com/
+- https://freshfacesrx.com/
+- https://www.balancehealthtx.com/
+- https://balancedaestheticsdenver.com/
+- https://aspire-cc.com/
+- https://www.aestheticspecialistshtx.com/
+- https://varenyagalleria.com/
+- https://bigmishra.com/
+- https://hebsurherbals.com/
+- https://gvsfoods.com/
+  
 
 ## Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/zakirhusain-wordpress
-- GitHub: https://github.com/YOUR-USERNAME
+- GitHub: [https://github.com/](https://github.com/zak123456)
